@@ -1,0 +1,11 @@
+name: reply-note
+
+version: 1.0.0
+description: Attach a short note to the next reply in this chat.
+
+# 自动更新
+# hermes plugins manifest . 
+provides_tools:
+  - attach_note
+provides_hooks:
+  - transform_llm_output
